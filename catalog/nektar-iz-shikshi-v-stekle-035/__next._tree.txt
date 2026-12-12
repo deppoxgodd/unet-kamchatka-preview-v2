@@ -1,7 +1,7 @@
-:HL["/unet-kamchatka-preview-v2/_next/static/chunks/39u8w72vgom_y.css","style"]
-:HL["/unet-kamchatka-preview-v2/_next/static/chunks/24y6tfrrhzi59.css","style"]
+:HL["/unet-kamchatka-preview-v2/_next/static/chunks/3xkbxlzbqz2uy.css","style"]
+:HL["/unet-kamchatka-preview-v2/_next/static/chunks/3s504cnpxf6w6.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"nektar-iz-shikshi-v-stekle-035","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"catalog","h":262212,"c":"$Q2"}]]
-0:{"b":"zH44_GnSUkWPjnumIgJBv","t":{"t":{"s":"","h":262168,"c":"$Q1"}}}
+0:{"b":"mmvCt6N1edaiNdvbwlTsC","t":{"t":{"s":"","h":262168,"c":"$Q1"}}}
