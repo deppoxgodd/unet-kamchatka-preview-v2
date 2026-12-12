@@ -1,7 +1,7 @@
 :HL["/unet-kamchatka-preview-v2/_next/static/chunks/3xkbxlzbqz2uy.css","style"]
-:HL["/unet-kamchatka-preview-v2/_next/static/chunks/2o_-h8r1f5ltx.css","style"]
+:HL["/unet-kamchatka-preview-v2/_next/static/chunks/1z2z9_hpncasw.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"malina-protyortaya-s-sakharom-v-steklyannoy-banke-005","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"catalog","h":262212,"c":"$Q2"}]]
-0:{"b":"wQWlZNJ6fRnCKt_oLlfRX","t":{"t":{"s":"","h":262168,"c":"$Q1"}}}
+0:{"b":"v9Hue4glEGbqEM8Y40eUo","t":{"t":{"s":"","h":262168,"c":"$Q1"}}}
