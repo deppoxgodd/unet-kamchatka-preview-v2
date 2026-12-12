@@ -1,0 +1,6 @@
+:HL["/unet-kamchatka-preview-v2/_next/static/chunks/39u8w72vgom_y.css","style"]
+:HL["/unet-kamchatka-preview-v2/_next/static/chunks/24y6tfrrhzi59.css","style"]
+:HC["/",""]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"contacts","h":64,"c":"$Q2"}]]
+0:{"b":"zH44_GnSUkWPjnumIgJBv","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

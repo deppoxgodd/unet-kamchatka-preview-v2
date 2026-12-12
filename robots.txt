@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: /
+
+Sitemap: https://deppoxgodd.github.io/unet-kamchatka-preview-v2/sitemap.xml
