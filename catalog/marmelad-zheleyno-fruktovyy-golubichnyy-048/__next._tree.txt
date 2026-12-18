@@ -1,7 +1,7 @@
 :HL["/unet-kamchatka-preview-v2/_next/static/chunks/3xkbxlzbqz2uy.css","style"]
-:HL["/unet-kamchatka-preview-v2/_next/static/chunks/0s8vez8xbud_j.css","style"]
+:HL["/unet-kamchatka-preview-v2/_next/static/chunks/27-b02_3eyvvl.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"marmelad-zheleyno-fruktovyy-golubichnyy-048","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"catalog","h":262212,"c":"$Q2"}]]
-0:{"b":"w5R5OP6sNlcJjrWbakGRP","t":{"t":{"s":"","h":262168,"c":"$Q1"}}}
+0:{"b":"1EgvO3erZxUihnsH5hOH-","t":{"t":{"s":"","h":262168,"c":"$Q1"}}}

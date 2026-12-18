@@ -1,6 +1,6 @@
 :HL["/unet-kamchatka-preview-v2/_next/static/chunks/3xkbxlzbqz2uy.css","style"]
-:HL["/unet-kamchatka-preview-v2/_next/static/chunks/0s8vez8xbud_j.css","style"]
+:HL["/unet-kamchatka-preview-v2/_next/static/chunks/27-b02_3eyvvl.css","style"]
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"production","h":64,"c":"$Q2"}]]
-0:{"b":"w5R5OP6sNlcJjrWbakGRP","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"1EgvO3erZxUihnsH5hOH-","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
